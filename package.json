@@ -1,0 +1,29 @@
+{
+  "name": "smartlink-url-shortener",
+  "version": "1.0.0",
+  "description": "SmartLink - Secure 3-Step URL Shortening Service",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build needed'",
+    "start": "vercel dev"
+  },
+  "keywords": [
+    "url-shortener",
+    "link-shortener",
+    "secure-links",
+    "smartlink",
+    "vercel",
+    "static-site"
+  ],
+  "author": "SmartLink Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/smartlink-shortener.git"
+  },
+  "homepage": "https://smartlink.vercel.app",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
